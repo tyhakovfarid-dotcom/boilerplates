@@ -10,3 +10,5 @@ async def safe_edit(query, text, reply_markup=None):
             pass  # Игнорируем, если сообщение не изменилось
         else:
             raise e
+
+# и снова тут была кошка пингвин

@@ -24,3 +24,5 @@ async def menu(user_id, query, context):
         "это меню и да тут зацикленно",
         reply_markup=reply_markup
     )
+
+# и тут тоже была кошка пингвик

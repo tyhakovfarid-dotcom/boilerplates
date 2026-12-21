@@ -23,3 +23,5 @@ def log_write(user_id, log_message):
     with open(file_path, "a", encoding="utf-8") as f:
         time_now = datetime.now().strftime("%H:%M:%S")
         f.write(f"[{time_now}] {log_message}\n")
+
+# а здесь, да снова кошка пингвин
